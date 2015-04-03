@@ -1,5 +1,6 @@
 # How to install in the Deluge GUI
 More details are available at http://dev.deluge-torrent.org/wiki/Plugins#InstallingPlugins
+
 1. Download and extract the ZIP file.
 1. In Deluge, open the Preferences window and select Plugins from the list on the left.
 1. Click the button marked "+ Install Plugin".
